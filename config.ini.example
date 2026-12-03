@@ -1,0 +1,8 @@
+# Copy to config.ini (git-ignored) and fill in. Read by lmQuery.py.
+# lmQuery.py passes engine='adversarial', i.e. an Azure OpenAI deployment name;
+# change that string in lmQuery.py to your own deployment.
+[openai]
+api_type = azure
+api_base = https://YOUR-RESOURCE.openai.azure.com/
+api_version = YOUR_API_VERSION
+api_key = YOUR_API_KEY

@@ -1,0 +1,11 @@
+# Inferred from imports in utils.py, lmQuery.py, and the notebooks. Versions unpinned.
+pandas
+tqdm
+datasets
+transformers
+vllm
+autoawq
+deep-translator
+langdetect
+openai<1.0  # lmQuery.py uses the legacy openai.ChatCompletion / engine= API
+jupyter

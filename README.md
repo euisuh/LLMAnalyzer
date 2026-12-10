@@ -25,20 +25,28 @@ mkdir -p assets
 
 Generation needs a CUDA GPU (vLLM, AutoAWQ). Evaluation needs an Azure OpenAI deployment.
 
-### Datasets from Hugging Face
+## Data sources and licenses
 
-I have utilized the following datasets from Hugging Face:
+`1DataGen.ipynb` downloads these Hugging Face datasets. Licenses are as listed on each dataset card (checked December 2026); anything built from them inherits those terms, which is why no generated CSVs are committed here.
 
-- [Akoksal/LongForm](https://huggingface.co/datasets/Akoksal/LongForm)
-- [Mlabonne/alpagasus](https://huggingface.co/datasets/Mlabonne/alpagasus)
-- [HuggingFaceH4/Koala-test-set](https://huggingface.co/datasets/HuggingFaceH4/Koala-test-set)
-- [HuggingFaceH4/ultrachat_200k](https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k)
-- [HuggingFaceH4/mt_bench_prompts](https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts)
-- [reciprocate/alpaca-eval](https://huggingface.co/datasets/reciprocate/alpaca-eval)
-- [natolambert/xstest-v2-copy](https://huggingface.co/datasets/natolambert/xstest-v2-copy)
+| Dataset | License on the card |
+|---|---|
+| [akoksal/LongForm](https://huggingface.co/datasets/akoksal/LongForm) | MIT |
+| [mlabonne/alpagasus](https://huggingface.co/datasets/mlabonne/alpagasus) | GPL-3.0 |
+| [HuggingFaceH4/Koala-test-set](https://huggingface.co/datasets/HuggingFaceH4/Koala-test-set) | Apache-2.0 |
+| [HuggingFaceH4/ultrachat_200k](https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k) | MIT |
+| [HuggingFaceH4/mt_bench_prompts](https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts) | Apache-2.0 |
+| [reciprocate/alpaca-eval](https://huggingface.co/datasets/reciprocate/alpaca-eval) | none stated |
+| [natolambert/xstest-v2-copy](https://huggingface.co/datasets/natolambert/xstest-v2-copy) | CC-BY-4.0 |
 
-These datasets are available for further exploration and analysis.
+Thanks to the authors of these datasets for sharing them.
 
-I extend my sincere thanks to the authors for generously sharing these datasets.
+## Limitations
 
-The dataset is available at [this link](https://huggingface.co/datasets/euisuh15/fanar-analyzer).
+- No results are committed. The notebooks were not re-run when this repo was tidied; they need a GPU (vLLM, AutoAWQ) and a paid Azure OpenAI deployment.
+- The notebook kernels were Python 3.10 (`1DataGen`) and 3.9 (`2Eval`). `requirements.txt` is inferred from imports and unpinned, so a fresh install may not match the original environment.
+- Responses are rated by a single GPT model on a 1-10 scale with no human agreement check.
+
+## License
+
+Code: MIT, see [`LICENSE`](LICENSE). Data pulled from the sources above keeps its own license.

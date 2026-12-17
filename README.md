@@ -1,5 +1,7 @@
 # LLMAnalyzer
 
+> Early project (2024): exploratory notebooks for building an Arabic/English prompt set and rating LLM responses with GPT. Kept for reference; not maintained.
+
 Notebooks and helpers for building a small Arabic/English prompt dataset from Hugging Face sources, collecting responses from an LLM, and rating those responses with GPT.
 
 ## Contents
